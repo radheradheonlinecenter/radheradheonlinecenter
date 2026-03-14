@@ -1,7 +1,8 @@
 <!DOCTYPE html>
 <html>
+
 <head>
-<meta charset="UTF-8">
+
 <title>RADHE RADHE ONLINE CENTER</title>
 
 <style>
@@ -9,76 +10,162 @@
 body{
 margin:0;
 font-family:Segoe UI;
-background:linear-gradient(135deg,#0f2027,#2c5364,#00b09b);
+background:linear-gradient(135deg,#1e3c72,#2a5298,#00c9ff);
+text-align:center;
 color:white;
-text-transform:uppercase;
-font-weight:bold;
 }
+
+/* HEADER 3D */
 
 header{
-text-align:center;
+
 font-size:42px;
-padding:40px;
-text-shadow:4px 4px 15px black;
+padding:25px;
+font-weight:bold;
+letter-spacing:2px;
+
+text-shadow:
+3px 3px 0 #000,
+6px 6px 10px #000;
+
 }
+
+/* GRID */
 
 .grid{
+
 display:grid;
-grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
 gap:30px;
-padding:30px;
+padding:40px;
+
 }
+
+/* CARD 3D */
 
 .card{
+
 background:linear-gradient(145deg,#ffffff,#e6e6e6);
-color:#111;
-border-radius:25px;
+
+border-radius:20px;
+
 padding:30px;
-text-align:center;
-box-shadow:10px 10px 25px #00000050,-6px -6px 20px #ffffff;
-transition:0.3s;
+
 cursor:pointer;
+
+text-decoration:none;
+
+color:black;
+
+font-weight:bold;
+
+transition:0.3s;
+
+box-shadow:
+
+10px 10px 25px rgba(0,0,0,0.5),
+
+-6px -6px 20px rgba(255,255,255,0.8);
+
 }
+
+/* CARD HOVER */
 
 .card:hover{
-transform:scale(1.08);
+
+transform:translateY(-10px) scale(1.08);
+
+box-shadow:
+
+0 25px 40px rgba(0,0,0,0.8);
+
 }
+
+/* ICON 3D */
 
 .icon{
-font-size:48px;
-margin-bottom:10px;
+
+font-size:45px;
+
+margin-bottom:12px;
+
+text-shadow:
+
+2px 2px 0 #000,
+
+4px 4px 6px rgba(0,0,0,0.6);
+
 }
 
-.btn{
-margin-top:10px;
-background:#ff7b00;
-border:none;
-padding:10px 20px;
-border-radius:12px;
-color:white;
-font-weight:bold;
-cursor:pointer;
+/* TEXT 3D */
+
+.card{
+
+font-size:18px;
+
+text-transform:uppercase;
+
+text-shadow:
+
+1px 1px 0 #fff,
+
+2px 2px 2px rgba(0,0,0,0.4);
+
 }
+
+/* SECTION */
 
 .section{
+
 display:none;
+
 }
+
+/* BACK BUTTON */
 
 .back{
-padding:20px;
-cursor:pointer;
-font-size:18px;
-}
 
-footer{
-text-align:center;
-padding:30px;
-font-size:28px;
-letter-spacing:3px;
-text-shadow:3px 3px 10px black;
+font-size:22px;
+
+font-weight:bold;
+
+margin:20px;
+
+cursor:pointer;
+
+text-shadow:
+
+2px 2px 5px black;
+
 }
 
 </style>
+
+<script>
+
+function openFolder(id){
+
+document.getElementById("home").style.display="none";
+
+let sections=document.querySelectorAll(".section");
+
+sections.forEach(s=>s.style.display="none");
+
+document.getElementById(id).style.display="block";
+
+}
+
+function goHome(){
+
+let sections=document.querySelectorAll(".section");
+
+sections.forEach(s=>s.style.display="none");
+
+document.getElementById("home").style.display="grid";
+
+}
+
+</script>
 
 </head>
 
@@ -95,9 +182,9 @@ text-shadow:3px 3px 10px black;
 EDUCATION
 </div>
 
-<div class="card" onclick="openFolder('vacancy')">
-<div class="icon">💼</div>
-VACANCY
+<div class="card" onclick="openFolder('scholarship')">
+<div class="icon">💰</div>
+SCHOLARSHIP
 </div>
 
 <div class="card" onclick="openFolder('ojas')">
@@ -105,114 +192,185 @@ VACANCY
 OJAS
 </div>
 
-<div class="card" onclick="openFolder('parivahan')">
-<div class="icon">🚗</div>
-MPARIVAHAN
-</div>
-
 <div class="card" onclick="openFolder('aadhaar')">
 <div class="icon">🪪</div>
 AADHAAR
 </div>
 
+<div class="card" onclick="openFolder('parivahan')">
+<div class="icon">🚗</div>
+MPARIVAHAN
+</div>
+
 <div class="card" onclick="openFolder('gov')">
 <div class="icon">🏛</div>
-GOVERNMENT SERVICES
+GOVERNMENT SERVICE
 </div>
 
 <div class="card" onclick="openFolder('citizen')">
 <div class="icon">👤</div>
-CITIZEN SERVICES
+CITIZEN SERVICE
 </div>
+
+<div class="card" onclick="openFolder('vacancy')">
+<div class="icon">💼</div>
+VACANCY
+</div>
+
+<a class="card" href="https://pass.gsrtc.in/" target="_blank">
+
+<div class="icon">🚌</div>
+
+BUS PASS
+
+</a>
 
 </div>
 
 <!-- EDUCATION -->
 
 <div id="education" class="section">
+
 <div class="back" onclick="goHome()">⬅ BACK</div>
 
 <div class="grid">
 
-<div class="card"><div class="icon">🏫</div>HNGU RESULT
-<a href="https://erp.ngu.ac.in/erp/Form_Student_Web_Result.aspx" target="_blank"><button class="btn">OPEN</button></a></div>
+<a class="card" href="https://erp.ngu.ac.in/erp/Form_Student_Web_Result.aspx" target="_blank">
 
-<div class="card"><div class="icon">💻</div>HNGU ERP LOGIN
-<a href="https://erp.ngu.ac.in/erp/" target="_blank"><button class="btn">OPEN</button></a></div>
+<div class="icon">📄</div>
 
-<div class="card"><div class="icon">🎓</div>DEGREE CERTIFICATE
-<a href="https://student.ngu.ac.in/Default.aspx" target="_blank"><button class="btn">OPEN</button></a></div>
+HNGU RESULT
 
-<div class="card"><div class="icon">🎓</div>BAOU RESULT
-<a href="https://baou.edu.in/result-related-link" target="_blank"><button class="btn">OPEN</button></a></div>
+</a>
 
-<div class="card"><div class="icon">📝</div>BAOU ADMISSION
-<a href="https://baou.edu.in/admission-student" target="_blank"><button class="btn">OPEN</button></a></div>
+<a class="card" href="https://erp.ngu.ac.in/erp/" target="_blank">
 
-<div class="card"><div class="icon">📘</div>NEET
-<a href="https://neet.nta.nic.in/" target="_blank"><button class="btn">OPEN</button></a></div>
+<div class="icon">💻</div>
 
-<div class="card"><div class="icon">📘</div>NEET PG
-<a href="https://mcc.nic.in/pg-medical-counselling/" target="_blank"><button class="btn">OPEN</button></a></div>
+ERP LOGIN
 
-<div class="card"><div class="icon">📗</div>JEE MAIN
-<a href="https://jeemain.nta.nic.in/" target="_blank"><button class="btn">OPEN</button></a></div>
+</a>
 
-<div class="card"><div class="icon">📰</div>MARU GUJARAT
-<a href="https://www.marugujarat.in/" target="_blank"><button class="btn">OPEN</button></a></div>
+<a class="card" href="https://student.ngu.ac.in/" target="_blank">
 
-<!-- ADMISSION LINKS -->
+<div class="icon">🎓</div>
 
-<div class="card"><div class="icon">🎓</div>GCAS ADMISSION
-<a href="https://gcas.gujgov.edu.in/" target="_blank"><button class="btn">OPEN</button></a></div>
+DEGREE CERTIFICATE
 
-<div class="card"><div class="icon">🏥</div>MEDICAL ADMISSION
-<a href="https://www.medadmgujarat.org/" target="_blank"><button class="btn">OPEN</button></a></div>
+</a>
 
-<div class="card"><div class="icon">💉</div>GUJARAT NURSING COUNCIL
-<a href="https://www.gujaratnursingcouncil.org/" target="_blank"><button class="btn">OPEN</button></a></div>
+<a class="card" href="https://baou.edu.in/result-related-link" target="_blank">
 
-<div class="card"><div class="icon">🏫</div>NVS ADMISSION
-<a href="https://cbseitms.nic.in/2025/nvsix_9/" target="_blank"><button class="btn">OPEN</button></a></div>
+<div class="icon">📄</div>
 
-<div class="card"><div class="icon">🪖</div>SAINIK SCHOOL
-<a href="https://pesa.ncog.gov.in/sainikschoolecounselling/landingpage" target="_blank"><button class="btn">OPEN</button></a></div>
+BAOU RESULT
+
+</a>
+
+<a class="card" href="https://baou.edu.in/admission-student" target="_blank">
+
+<div class="icon">🎓</div>
+
+BAOU ADMISSION
+
+</a>
+
+<a class="card" href="https://neet.nta.nic.in/" target="_blank">
+
+<div class="icon">🧬</div>
+
+NEET
+
+</a>
+
+<a class="card" href="https://mcc.nic.in/pg-medical-counselling/" target="_blank">
+
+<div class="icon">🧬</div>
+
+NEET PG
+
+</a>
+
+<a class="card" href="https://nbe.edu.in/" target="_blank">
+
+<div class="icon">📘</div>
+
+NBE
+
+</a>
+
+<a class="card" href="https://jeemain.nta.nic.in/" target="_blank">
+
+<div class="icon">📐</div>
+
+JEE
+
+</a>
+
+<a class="card" href="https://cbseitms.nic.in/2025/nvsix_9/" target="_blank">
+
+<div class="icon">🏫</div>
+
+NAVODAYA
+
+</a>
+
+<a class="card" href="https://pesa.ncog.gov.in/sainikschoolecounselling/landingpage" target="_blank">
+
+<div class="icon">🪖</div>
+
+SAINIK SCHOOL
+
+</a>
 
 </div>
+
 </div>
 
-<!-- VACANCY -->
+<!-- OJAS -->
 
-<div id="vacancy" class="section">
+<div id="ojas" class="section">
+
 <div class="back" onclick="goHome()">⬅ BACK</div>
 
 <div class="grid">
 
-<div class="card"><div class="icon">🚆</div>RRB
-<a href="https://www.rrbapply.gov.in/#/auth/landing" target="_blank"><button class="btn">OPEN</button></a></div>
+<a class="card" href="https://ojas.gujarat.gov.in/" target="_blank">
 
-<div class="card"><div class="icon">🪖</div>INDIAN ARMY
-<a href="https://joinindianarmy.nic.in/Authentication.aspx" target="_blank"><button class="btn">OPEN</button></a></div>
+<div class="icon">📋</div>
+
+OJAS
+
+</a>
+
+<a class="card" href="https://gpsc-ojas.gujarat.gov.in/" target="_blank">
+
+<div class="icon">📑</div>
+
+GPSC
+
+</a>
+
+<a class="card" href="https://hc-ojas.gujarat.gov.in/" target="_blank">
+
+<div class="icon">⚖</div>
+
+HC OJAS
+
+</a>
+
+<a class="card" href="https://upsc.gov.in/apply-online" target="_blank">
+
+<div class="icon">🏛</div>
+
+UPSC
+
+</a>
 
 </div>
+
 </div>
-
-<script>
-
-function openFolder(id){
-document.getElementById("home").style.display="none";
-document.querySelectorAll(".section").forEach(e=>e.style.display="none");
-document.getElementById(id).style.display="block";
-}
-
-function goHome(){
-document.querySelectorAll(".section").forEach(e=>e.style.display="none");
-document.getElementById("home").style.display="grid";
-}
-
-</script>
-
-<footer>RADHE RADHE</footer>
 
 </body>
+
 </html>
